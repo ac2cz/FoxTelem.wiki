@@ -1,4 +1,4 @@
-# Define a new Spacecraft for FoxTelem
+### Procedure to define a new Spacecraft for FoxTelem
 
 Create a file that ends with .MASTER e.g. FOX1A_fm.MASTER is the spacecraft file for the AO-85 flight model. In future don't put a paramater in the filename that will change over time.  e.g. it is hard to change from em for Engineering Model to fm for Flight Model when a new release of the software is distributed.
 
