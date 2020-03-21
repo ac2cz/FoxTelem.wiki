@@ -11,7 +11,6 @@ The file must contain the following keys:
 |name|String|
 |displayName|String|
 |description|String|
-
 |EXP1|Integer|
 |EXP2|Integer|
 |EXP3|Integer|
@@ -19,18 +18,18 @@ The file must contain the following keys:
 |IHU_SN|Integer|
 |catalogNumber|Integer|
 |maxFreqBoundkHz|Integer|
-|measurementsFileName=measurements.csv
+|measurementsFileName|String|
 |minFreqBoundkHz|Integer|
 |model|Integer|
 |mpptResistanceError|Float|
 |mpptSensorOffThreshold|Integer|
-|passMeasurementsFileName=passmeasurements.csv
+|passMeasurementsFileName|String|
 |telemetryDownlinkFreqkHz|Integer|
 |track|Boolean|
 |useIHUVBatt|Boolean|
 |user_format|Integer|
 
-The file contains several lists of values.  These are all defined in the same way.  A mandatory value must be present which defines how many items there are in the list.  Then a row must be present for each item in the list.  The following lists must be defined:
+The file contains several lists of values.  These are all defined in the same way.  A mandatory value must be present which defines how many items there are in the list.  Then one or more rows must be present for each item in the list.  The following lists must be defined:
 
 |Key|Value|
 |---|-----|
@@ -40,7 +39,7 @@ The file contains several lists of values.  These are all defined in the same wa
 
 Each list then needs to define all the values. 
 
-For (payload) layouts the following rows are required for each item in the list:
+For (payload) layouts the following rows are required for each item in the list, where N is the number of the row starting from 0:
 |Key|Value|
 |---|-----|
 |layoutN.filename|String|
@@ -63,6 +62,7 @@ The file can also contain the following optional properties:
 |Key|Value|
 |---|-----|
 |hasCanBus|Boolean|
+|hasImprovedCommandReceiver|Boolean|
 |hasImprovedCommandReceiverII|Boolean|
 |hasModeInHeader|Boolean|
 |useConversionCoeffs|Boolean|
