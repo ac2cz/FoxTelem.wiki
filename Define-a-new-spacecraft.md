@@ -21,8 +21,6 @@ The file must contain the following keys:
 |measurementsFileName|String|
 |minFreqBoundkHz|Integer|
 |model|Integer|
-|mpptResistanceError|Float|
-|mpptSensorOffThreshold|Integer|
 |passMeasurementsFileName|String|
 |telemetryDownlinkFreqkHz|Integer|
 |track|Boolean|
@@ -69,7 +67,12 @@ The file can also contain the following optional properties:
 |conversionCurvesFileName|String|
 |localServer|String|
 |localServerPort|Integer|
-
+|mpptResistanceError|Float|
+|mpptSensorOffThreshold|Integer|
+|memsRestValueX|Integer|
+|memsRestValueY|Integer|
+|memsRestValueZ|Integer|
+|hasFixedReset|Boolean|
 
 The file also contains the following optional lists of values.
 
