@@ -12,47 +12,33 @@ The file must contain the following keys:
 |displayName|String|
 |description|String|
 
-|EXP1=1
-|EXP2=0
-|EXP3=0
-|EXP4=0
-|IHU_SN=31
-|catalogNumber=0
-|hasCanBus=false
-|hasImprovedCommandReceiverII=true
-|hasModeInHeader=true
-|useConversionCoeffs=true
-|conversionCurvesFileName=GOLF-T_conversion_curves.csv
-localServer=
-localServerPort=4000
-maxFreqBoundkHz=435810
-measurementsFileName=measurements.csv
-minFreqBoundkHz=435790
-model=0
-mpptResistanceError=6.58
-mpptSensorOffThreshold=1600
-passMeasurementsFileName=passmeasurements.csv
-telemetryDownlinkFreqkHz=435800
-track=false
-useIHUVBatt=false
-user_format=4
+|EXP1|Integer|
+|EXP2|Integer|
+|EXP3|Integer|
+|EXP4|Integer|
+|IHU_SN|Integer|
+|catalogNumber|Integer|
+|maxFreqBoundkHz|Integer|
+|measurementsFileName=measurements.csv
+|minFreqBoundkHz|Integer|
+|model|Integer|
+|mpptResistanceError|Float|
+|mpptSensorOffThreshold|Integer|
+|passMeasurementsFileName=passmeasurements.csv
+|telemetryDownlinkFreqkHz|Integer|
+|track|Boolean|
+|useIHUVBatt|Boolean|
+|user_format|Integer|
 
 The file contains several lists of values.  These are all defined in the same way.  A mandatory value must be present which defines how many items there are in the list.  Then a row must be present for each item in the list.  The following lists must be defined:
 
 |Key|Value|
 |---|-----|
-|numberOfFrameLayouts|Integer|
 |numberOfLayouts|Integer|
 |numberOfLookupTables|Integer|
 |numberOfSources|Integer|
 
 Each list then needs to define all the values. 
-
-For Frame Layouts the following rows are required for each item in the list, where N is the row number starting from 0:
-|Key|Value|
-|---|-----|
-|frameLayoutN.filename|String|
-|frameLayoutN.name|String|
 
 For (payload) layouts the following rows are required for each item in the list:
 |Key|Value|
@@ -71,3 +57,28 @@ For sources the following rows are required for each item in the list:
 |---|-----|
 |sourceN.name|String|
 |sourceN.formatName|String|
+
+
+The file can also contain the following optional properties:
+|Key|Value|
+|---|-----|
+|hasCanBus|Boolean|
+|hasImprovedCommandReceiverII|Boolean|
+|hasModeInHeader|Boolean|
+|useConversionCoeffs|Boolean|
+|conversionCurvesFileName|String|
+|localServer|String|
+|localServerPort|Integer|
+
+
+The file also contains the following optional lists of values.
+
+|Key|Value|
+|---|-----|
+|numberOfFrameLayouts|Integer|
+
+For Frame Layouts the following rows are required for each item in the list, where N is the row number starting from 0:
+|Key|Value|
+|---|-----|
+|frameLayoutN.filename|String|
+|frameLayoutN.name|String|
